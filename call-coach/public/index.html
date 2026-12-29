@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call Coach</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <form id="prospect" autocomplete="off">
+      <label>Name <input name="name"></label>
+      <label>Company <input name="company"></label>
+      <label>Area <input name="area" placeholder="Tampa"></label>
+      <label class="wide">Notes <input name="notes" placeholder="Anything you know about them"></label>
+    </form>
+    <div class="controls">
+      <span id="status" role="status">Not listening</span>
+      <button id="start" class="primary">Start call</button>
+      <button id="stop" hidden>End call</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="stage" aria-label="What to say">
+      <p id="source">Ready</p>
+      <p id="say">Fill in who you're calling, put your iPhone on speaker, then press Start call.</p>
+      <ul id="notes"></ul>
+      <p id="tip"></p>
+      <div id="consent" hidden>
+        <button id="yes" class="primary">They said yes, start listening</button>
+        <button id="no">They said no, buttons only</button>
+      </div>
+      <button id="help" hidden>Suggest a line now <kbd>Space</kbd></button>
+    </section>
+
+    <section id="transcript" aria-label="Transcript">
+      <div class="head">
+        <h2>Transcript</h2>
+        <button id="copy" hidden>Copy</button>
+      </div>
+      <p id="fix" hidden>Wrong name on a line? Click it.</p>
+      <div id="lines"></div>
+      <p id="partial"></p>
+    </section>
+  </main>
+
+  <footer>
+    <h2>They said</h2>
+    <div id="objections" class="buttons"></div>
+    <h2>Call stage</h2>
+    <div id="stages" class="buttons"></div>
+  </footer>
+
+  <script src="/elevenlabs.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

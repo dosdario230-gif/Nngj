@@ -1,0 +1,4 @@
+node_modules/
+.env
+# Private: your real prices and lines. Only the generic example is committed.
+playbook.md

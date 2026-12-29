@@ -1,0 +1,18 @@
+{
+  "name": "call-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Listens to a sales call on speaker and shows the next line to say",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@elevenlabs/client": "^1.45.0"
+  }
+}
